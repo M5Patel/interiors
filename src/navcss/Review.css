@@ -1,0 +1,192 @@
+.review-section {
+  background: linear-gradient(135deg, #2d2d2d, #383838);
+  color: #ffffff;
+  padding: 80px 60px;
+  text-align: center;
+  min-height: 100vh;
+}
+
+.title {
+  font-size: 45px;
+  font-weight: 700;
+  margin-bottom: 60px;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+.review-container {
+  display: flex;
+  justify-content: center;
+  gap: 35px;
+  flex-wrap: wrap;
+}
+
+.review-card {
+  background: #00000097;
+  padding: 30px 25px;
+  width: 310px;
+  cursor: pointer;
+  border-radius: 18px;
+  text-align: left;
+  transition: all 0.4s ease-in-out;
+  border: 1px solid #2a2a2a;
+  box-shadow: 0px 4px 15px rgba(0,0,0,0.3);
+}
+
+.review-card:hover {
+  transform: translateY(-12px);
+  background: #000000;
+  color:#ffffff;
+  box-shadow: 0px 10px 25px rgba(10, 148, 0, 0.315);
+  border-color: #04ff00;
+}
+
+.stars {
+  color: #ffda4a;
+  font-size: 22px;
+  letter-spacing: 2px;
+}
+
+.review-card p {
+  margin: 18px 0;
+  font-size: 16px;
+  line-height: 1.6;
+  opacity: 0.9;
+}
+
+.profile {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-top: 20px;
+}
+
+.profile img {
+  width: 55px;
+  height: 55px;
+  border-radius: 50%;
+  border: 2px solid #ffdb49;
+}
+
+.profile h4 {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.profile span {
+  font-size: 14px;
+  opacity: 0.75;
+}
+
+/* ===============================
+   Responsive Adjustments
+================================ */
+
+/* Large laptops & desktops */
+@media (max-width: 1200px) {
+  .review-section {
+    padding: 70px 40px;
+  }
+
+  .title {
+    font-size: 40px;
+    margin-bottom: 50px;
+  }
+}
+
+/* Tablets (landscape & portrait) */
+@media (max-width: 992px) {
+  .review-section {
+    padding: 60px 30px;
+  }
+
+  .title {
+    font-size: 36px;
+    letter-spacing: 1.5px;
+  }
+
+  .review-container {
+    gap: 25px;
+  }
+
+  .review-card {
+    width: 280px;
+    padding: 26px 22px;
+  }
+}
+
+/* Small tablets & large mobiles */
+@media (max-width: 768px) {
+  .review-section {
+    padding: 50px 20px;
+  }
+
+  .title {
+    font-size: 32px;
+    margin-bottom: 40px;
+  }
+
+  .review-container {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .review-card {
+    width: 100%;
+    max-width: 420px;
+  }
+
+  .review-card:hover {
+    transform: translateY(-8px);
+  }
+}
+
+/* Mobile devices */
+@media (max-width: 480px) {
+  .review-section {
+    padding: 40px 16px;
+  }
+
+  .title {
+    font-size: 26px;
+    letter-spacing: 1px;
+    margin-bottom: 30px;
+  }
+
+  .review-card {
+    padding: 22px 18px;
+  }
+
+  .stars {
+    font-size: 20px;
+  }
+
+  .review-card p {
+    font-size: 15px;
+  }
+
+  .profile img {
+    width: 48px;
+    height: 48px;
+  }
+
+  .profile h4 {
+    font-size: 16px;
+  }
+
+  .profile span {
+    font-size: 13px;
+  }
+}
+
+/* Extra small devices */
+@media (max-width: 360px) {
+  .title {
+    font-size: 24px;
+  }
+
+  .review-card p {
+    font-size: 14px;
+  }
+}
